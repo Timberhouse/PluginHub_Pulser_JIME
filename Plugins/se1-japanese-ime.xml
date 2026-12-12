@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>39ba9890-16fa-466a-b1e8-e44dd9b4d442</Id>
+  <RepoId>Timberhouse/se1-japanese-ime</RepoId>
+  <FriendlyName>Japanese IME</FriendlyName>
+  <Author>Timberhouse</Author>
+  <Tooltip>Enables Microsoft Japanese IME in editable game text fields.</Tooltip>
+  <Description>Windows client plugin for Space Engineers 1. Provides Microsoft Japanese IME composition, a mode indicator and focus recovery. Japanese glyphs require a compatible game font.</Description>
+  <Platforms>Windows</Platforms>
+  <Runtimes>CLR;CoreCLR</Runtimes>
+  <SourceDirectories>
+    <Directory>src</Directory>
+  </SourceDirectories>
+  <Commit>7e14ceb5cb952b7f2c4d68447ea9bf63169e35d8</Commit>
+  <Hidden>false</Hidden>
+</PluginData>
